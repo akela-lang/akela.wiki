@@ -1,6 +1,5 @@
+## Unix
 First build LLVM.
-
-## LLVM Unix
 ```
 git clone https://github.com/llvm/llvm-project
 cd llvm-project
@@ -8,7 +7,8 @@ cmake -S llvm -B build-release -DCMAKE_BUILD_TYPE=Release -DLLVM_ENABLE_ASSERTIO
 ninja -C build-release check-llvm
 ```
 
-## LLVM Windows
+## Windows
+First build LLVM.
 ```
 git clone https://github.com/llvm/llvm-project
 cd llvm-project
