@@ -1,3 +1,5 @@
+First build LLVM.
+
 ## LLVM Unix
 ```
 git clone https://github.com/llvm/llvm-project
