@@ -1,4 +1,4 @@
-## Unix
+## Unix-Like
 First build LLVM.
 ```
 git clone https://github.com/llvm/llvm-project
