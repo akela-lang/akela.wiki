@@ -7,6 +7,12 @@ cmake -S llvm -B build-release -DCMAKE_BUILD_TYPE=Release -DLLVM_ENABLE_ASSERTIO
 ninja -C build-release check-llvm
 ```
 
+Build Akela.
+```
+cmake -B cmake-build-debug -DLLVM_SEARCH=../llvm-project/build-release -DCMAKE_BUILD_TYPE=Debug -G Ninja
+ninja -C cmake-build-debug
+```
+
 ## Windows
 First build LLVM.
 ```
