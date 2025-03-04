@@ -23,3 +23,6 @@ cmake -S llvm -B build-release -G "Visual Studio 17 2022" -DCMAKE_BUILD_TYPE=Rel
 Build the resulting solution in directory, build-release, with Visual Studio.
 
 Build Akela.
+```
+cmake -B cmake-build-debug -DLLVM_SEARCH=../llvm-project/build-release -DCMAKE_BUILD_TYPE=Debug -G "Visual Studio 17 2022"
+```
